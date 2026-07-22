@@ -31,6 +31,7 @@ The electronics inside are a $2 STM32 Blue Pill running custom USB HID firmware 
 | ![Electronics](media/Electronics%20base.jpg) | Blue Pill STM32 and wiring inside the base |
 | ![Internal Switches](media/Internal%20main%20switches.jpg) | Button and switch wiring closeup |
 | ![Raw Wood](media/Raw%20Look.jpg) | Before paint — hand-carved wooden grip |
+| ![Mounted Electronics](media/Mounted%20Electronic%20base.jpg) | Blue Pill mounted on zero board in base |
 
 ---
 

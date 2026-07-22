@@ -8,6 +8,7 @@
 | `Electronics base.jpg` | Internal electronics and wiring |
 | `Front View.jpg` | Front perspective of the grip |
 | `Internal main switches.jpg` | Button and switch wiring |
+| `Mounted Electronic base.jpg` | Blue Pill mounted on zero board in base |
 | `Raw Look.jpg` | Unpainted carved wood — before finishing |
 | `Side View.jpg` | Side profile showing ergonomic angle |
 
