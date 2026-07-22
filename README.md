@@ -14,10 +14,10 @@ The electronics inside are a $2 STM32 Blue Pill running custom USB HID firmware 
 
 | Video | Description |
 |---|---|
-| [FlightGear Demo](media/in%20Flightgear.mp4) | Working in FlightGear flight simulator |
-| [War Thunder Demo](media/in%20Warthunder.mp4) | Working in War Thunder combat flight sim |
-| [Gamepad Tester](media/in%20Gamepad%20tester.mp4) | All 4 axes and 10 buttons verified |
-| [Build Process](media/Raw%20Look.mp4) | Raw wood carving and construction |
+| [![FlightGear Demo](https://img.youtube.com/vi/1ls-qKi7sGk/0.jpg)](https://youtu.be/1ls-qKi7sGk) | Working in FlightGear flight simulator |
+| [![War Thunder Demo](https://img.youtube.com/vi/ON5MHJCGtuc/0.jpg)](https://youtube.com/shorts/ON5MHJCGtuc) | Working in War Thunder combat flight sim |
+| [![Gamepad Tester](https://img.youtube.com/vi/uougAmM3Qzw/0.jpg)](https://youtu.be/uougAmM3Qzw) | All 4 axes and 10 buttons verified |
+| [![Build Process](https://img.youtube.com/vi/WKsm3tVrR8w/0.jpg)](https://youtu.be/WKsm3tVrR8w) | Raw wood carving and construction |
 
 ---
 
