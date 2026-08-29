@@ -14,6 +14,8 @@ The electronics inside are a $2 STM32 Blue Pill running custom USB HID firmware 
 
 | Video | Description |
 |---|---|
+| [![HOTAS Gameplay Short](https://img.youtube.com/vi/q6JsBSR2o4E/0.jpg)](https://youtube.com/shorts/q6JsBSR2o4E) | HOTAS in action — gameplay short |
+| [![HOTAS Build Short](https://img.youtube.com/vi/rYxs2YHpl0Q/0.jpg)](https://youtube.com/shorts/rYxs2YHpl0Q) | Build process short |
 | [![FlightGear Demo](https://img.youtube.com/vi/1ls-qKi7sGk/0.jpg)](https://youtu.be/1ls-qKi7sGk) | Working in FlightGear flight simulator |
 | [![War Thunder Demo](https://img.youtube.com/vi/ON5MHJCGtuc/0.jpg)](https://youtube.com/shorts/ON5MHJCGtuc) | Working in War Thunder combat flight sim |
 | [![Gamepad Tester](https://img.youtube.com/vi/uougAmM3Qzw/0.jpg)](https://youtu.be/uougAmM3Qzw) | All 4 axes and 10 buttons verified |
